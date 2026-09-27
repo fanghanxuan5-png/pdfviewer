@@ -1,0 +1,6 @@
+<resources>
+    <color name="reader_paper_bg">#FAF7EE</color>
+    <color name="reader_text_color">#2C2C2C</color>
+    <color name="reader_surface">#FFFFFF</color>
+    <color name="reader_accent">#4A6572</color>
+</resources>

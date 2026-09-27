@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TXT阅读器</string>
+    <string name="shelf_title">我的书架</string>
+    <string name="import_book">导入本地图书</string>
+    <string name="empty_shelf_hint">书架空空如也，点击右下角按钮导入 TXT 小说吧！</string>
+    <string name="delete_book">从书架移除</string>
+    <string name="confirm_delete">确定从书架中移除该书吗？</string>
+    <string name="font_size">字号</string>
+    <string name="reading_progress">阅读进度</string>
+    <string name="encoding_label">编码</string>
+</resources>
